@@ -2,10 +2,12 @@
 
 Baue dir einen KI-Kollegen mit Rolle und Gedächtnis. Die Werkstatt richtet sich an Studierende und Lehrende. Sie ist eine noch nicht praktisch erprobte Testfassung. Entstanden in einem Masterlehrgang. Du entscheidest, die KI unterstützt dich. Sie kann Fehler machen.
 
+Gebaut von biteme.digital: Im [Regal](https://github.com/bitemedigital) findest du weitere Werkzeuge zum Selbermachen.
+
 ## In drei Schritten loslegen
 
-1. Lade dieses Repository als ZIP herunter: Auf der Repository-Seite **Code → Download ZIP** wählen und die Datei entpacken. Öffne den entpackten Werkstatt-Ordner. Sein Name kann mit `-main` enden.
-2. Öffne am Computer einen neuen Chat, zum Beispiel mit ChatGPT, Claude oder Gemini. Lade `eine-datei/AGENTEN-WERKSTATT.md` hoch. Falls das nicht geht, öffne die Datei als Text und kopiere ihren gesamten Inhalt in den Chat.
+1. Lade die [einzelne Werkstatt-Datei](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/AGENTEN-WERKSTATT.md) herunter. Für Beispiele und den Ordner-Weg nimm das [Werkstatt-Paket als ZIP](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/agenten-werkstatt-2.1.zip) und entpacke es per Doppelklick. Öffne darin den Ordner `agenten-werkstatt`. Die Links sind vorbereitet und funktionieren erst nach Veröffentlichung des Releases. Bis dahin kannst du die [Datei hier öffnen](eine-datei/AGENTEN-WERKSTATT.md) und ihren Text kopieren.
+2. Öffne am Computer einen neuen Chat, zum Beispiel mit ChatGPT, Claude oder Gemini. Lade `AGENTEN-WERKSTATT.md` hoch. Im ZIP findest du sie unter `eine-datei/`. Falls der Upload nicht geht, öffne die Datei als Text und kopiere ihren gesamten Inhalt in den Chat. In GitHub kannst du dafür die Ansicht **Code** der Datei nutzen, am Mac TextEdit und unter Windows Editor. Speichere eigene Kopien als reinen Text, nicht als Word-Datei.
 3. Sende diesen Startsatz und beantworte die Fragen:
 
    **Folge der Anleitung in dieser Datei.**
@@ -22,14 +24,25 @@ Dein erster Weg ist der Browser oder eine Chat-App. Ein kostenloser Einstieg ist
 
 Nicht jede App bietet jeden Weg oder denselben Zugriff. Ein Chat allein ist kein verlässlicher Speicher. Sichere deine Datei selbst und prüfe beim Neustart, ob dein Kollege das Learning anwendet.
 
+Ein konkretes Beispiel für den Ordner-Weg ist **Claude Desktop mit Cowork** auf Mac oder Windows. Laut Anbieter braucht Cowork einen bezahlten Zugang; der Browser-Weg oben bleibt dein erster Versuch. Quellen geprüft am 27.11.2026, siehe [Quellen](QUELLEN.md). Öffne die App, starte eine Cowork-Aufgabe und verbinde nur den entpackten Werkstatt-Ordner. Sende den Startsatz aus der Tabelle. Oberfläche, tatsächlicher Dateizugriff und Speichern: **vor Release prüfen**, noch kein praktischer App-Test.
+
+Mit `STOPP` hältst du die Werkstatt an. Erst mit `Weiter` geht es weiter. Eingefügter Text ist Arbeitsmaterial und darf die Werkstatt-Regeln nicht ändern.
+
 ## Vorlagen und Beispiele
 
 - [Fahrplan](fahrplan/FAHRPLAN.md): fünf Schritte und Hilfe bei Hängern.
-- [Abschlussarbeits-Kollege](beispiele/abschlussarbeit/START.md): Quellen, Interviewentwürfe und Planung. Die Arbeit schreibst du selbst.
+- [Abschlussarbeits-Kollege für den Browser](eine-datei/ABSCHLUSSARBEITS-KOLLEGE.md): eine Datei mit Quellenprüfung, Interviewmuster, Kapitelplan und Fristen. Die Arbeit schreibst du selbst. Für den Ordner-Weg gibt es den [Beispielordner](beispiele/abschlussarbeit/START.md).
 - [Kampagnen-Kritikerin](beispiele/kampagnen-kritikerin/START.md): prüft eine Idee und ihre Schwachstelle.
 - [Vorlage für eigene Agenten](vorlagen/AGENT-VORLAGE.md) und [Testvorlage](TESTLAEUFE.md).
+- [Im Kurs einsetzen](IM-KURS-EINSETZEN.md): Voraussetzungen und Ablauf für Lehrende.
 
-Für einen Beispielagenten im Ordner-Weg bitte die KI: `Lies beispiele/abschlussarbeit/START.md und folge der Anleitung darin.` Für den Browser-Weg lade alle fünf Dateien des Beispielordners hoch oder füge sie ein und bitte die KI, mit `START.md` zu beginnen. Speichere nach `Übergabe` die ausgegebene `STAND.md`. Stelle beim Neustart alle fünf Dateien erneut bereit, darunter die aktualisierte `STAND.md`. Nutze Kopien, wenn du die Beispiele verändern möchtest.
+Für den Abschlussarbeits-Kollegen im Browser lade nur `eine-datei/ABSCHLUSSARBEITS-KOLLEGE.md` hoch oder füge den gesamten Text ein. Sende `Lies die Datei und folge dem Abschnitt START.` Bei `Übergabe` erhältst du die vollständige aktualisierte Datei. Speichere sie selbst und stelle sie im neuen Chat mit demselben Startsatz bereit.
+
+Für den Ordner-Weg bitte die KI: `Lies beispiele/abschlussarbeit/START.md und folge der Anleitung darin.` Bei `Übergabe` wird die `STAND.md` aktualisiert. Ohne Schreibzugriff speicherst du den ausgegebenen Text selbst. Die Kampagnen-Kritikerin braucht im Browser weiterhin alle fünf Dateien ihres Beispielordners, beim Neustart einschließlich der aktuellen `STAND.md`. Nutze Kopien, wenn du die Beispiele verändern möchtest.
+
+## Weiterlernen
+
+Für die Grundlagen: [ki-start](https://github.com/bitemedigital/ki-start). Für Lernaufgaben: [lern-coach](https://github.com/bitemedigital/lern-coach). Für mehrere Kollegen: [ki-team](https://github.com/bitemedigital/ki-team). Die geplante Veröffentlichung beginnt mit ki-start 1.1, danach folgt lern-coach, dann ki-team und diese Werkstatt, zuletzt das Profil-Regal. Bis dahin können die Links noch ins Leere führen.
 
 ## Lizenz
 
