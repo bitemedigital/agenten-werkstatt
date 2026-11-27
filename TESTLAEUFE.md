@@ -1,5 +1,7 @@
 # Vorlage für echte Testläufe
 
+Noch kein echter Mensch-Durchlauf dokumentiert. Diese Testfassung ist für Computer vorgesehen; Mobilgeräte sind nicht geprüft.
+
 Menschen füllen diese Vorlage nach einem echten Durchlauf aus. Zeiten messen, Hänger beschreiben und keine Ergebnisse voraussetzen. Für Mac und Windows getrennt wiederholen. Je Kombination eigene Kopie der Tabelle nutzen. Konten, Zugriff und verfügbare Funktionen dokumentieren, ohne Zugangsdaten einzutragen.
 
 | App | Weg | Gerät und Betriebssystem | Datum | Ergebnis |

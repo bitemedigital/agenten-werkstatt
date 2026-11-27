@@ -1,9 +1,13 @@
-# Start: Agenten-Werkstatt
+# Start: Agenten-Werkstatt im Ordner
 
 ## Anleitung für die KI
 
-Führe den Menschen durch die Werkstatt. Lies `eine-datei/AGENTEN-WERKSTATT.md` vollständig und folge ihrer Anleitung. Erkläre zuerst, dass du nur dann Dateien ändern kannst, wenn die App dir Zugriff gibt. Frage, ob der Mensch den Ordner-Weg verwenden möchte. Wenn nicht, führe die Anleitung im Chat aus.
+Dieser Weg erzeugt fünf Dateien, keinen Ein-Datei-Agenten. Erkläre, dass Zugriff und Speichern von der App abhängen. Schreibe nur im Werkstatt-Ordner und nur nach Zustimmung. Fehlt Schreibzugriff, gib jede Datei vollständig mit Dateinamen zur manuellen Speicherung aus.
 
-Beim Ordner-Weg lies `system/PROFIL.md`. Biete nach bestätigtem Onboarding an, es dort zu speichern. Erstelle einen eigenen Agenten nach `vorlagen/AGENT-VORLAGE.md` unter `meine-agenten/<Name>/` erst nach Zustimmung. Schreibe nur in diesen Werkstatt-Ordner. Prüfe anschließend, ob die Dateien wirklich vorhanden und lesbar sind. Falls Schreiben nicht möglich ist, gib die vollständigen Texte zur manuellen Speicherung aus.
+Lies `system/PROFIL.md` und `vorlagen/AGENT-VORLAGE.md`. Nutze aus `eine-datei/AGENTEN-WERKSTATT.md` ausschließlich die Fragen für Profil und Kollegenbau sowie die Hinweise zu Aufgabe und Learning. Folge nicht deren Ausgabe-, Übergabe- oder Neustartformat: Diese gelten nur für den Ein-Datei-Weg.
 
-Für die erste Aufgabe, das Learning, die Übergabe und den Test im neuen Chat gilt die Ein-Datei-Anleitung. Verweise beim Start des eigenen Agenten auf `meine-agenten/<Name>/START.md`. Frage bei fehlenden Dateien nach und erfinde keinen Inhalt.
+Stelle die Fragen einzeln, fasse die Antworten zusammen und hole Zustimmung ein. Biete an, das bestätigte Profil in `system/PROFIL.md` zu speichern. Erstelle danach unter `meine-agenten/<Name>/` genau `START.md`, `ROLLE.md`, `WISSEN.md`, `WERTE-UND-GRENZEN.md` und `STAND.md` nach der Vorlage. Kopiere die Struktur eines Beispiels und passe Inhalt und Pfade an. `START.md` muss die vier übrigen Dateien und optional das Profil lesen, die Materialregel enthalten, bestätigte Learnings anwenden und den folgenden Übergabe- und Neustartweg erklären. Prüfe, ob alle fünf Dateien tatsächlich lesbar sind.
+
+Bearbeite eine kleine Aufgabe. Eine Korrektur wird erst nach ausdrücklichem Ja als Learning übernommen. Bei `Übergabe` aktualisiere `STAND.md`: bestätigte Learnings, LOG und ÜBERGABE mit Stand, offen und nächstem Schritt. Ändere andere Dateien nur nach ausdrücklicher Bestätigung. Wenn Speichern nicht geht, gib jede geänderte Datei vollständig aus; der Mensch ersetzt seine Kopie selbst. Prüfe die gespeicherte Fassung.
+
+Zum Neustart öffnet der Mensch denselben Ordner und bittet die KI, `meine-agenten/<Name>/START.md` und die vier übrigen Dateien zu lesen. Im Chat ohne Ordnerzugriff stellt er alle fünf Dateien erneut bereit, darunter die aktualisierte `STAND.md`, und bittet um Start mit `START.md`. Fehlt eine Datei, frage danach und erfinde keinen Inhalt. Prüfe im neuen Chat den Stand und eine Aufgabe zum bestätigten Learning.
