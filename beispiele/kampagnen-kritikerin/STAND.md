@@ -12,4 +12,4 @@
 
 Stand: bereit für die erste Aufgabe.
 Offen: Kontext und Auftrag.
-Nächster Schritt: Welche Idee soll ich für wen und mit welchem Ziel prüfen?
+Nächster Schritt: Idee klären, danach Zielgruppe und Ziel.

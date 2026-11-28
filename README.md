@@ -2,7 +2,7 @@
 
 Version 2.1 · Stand 30.11.2026.
 
-Baue dir einen KI-Kollegen mit Rolle und Gedächtnis. Die Werkstatt richtet sich an Studierende und Lehrende. Sie ist eine noch nicht praktisch erprobte Testfassung. Entstanden in einem Masterlehrgang. Du entscheidest, die KI unterstützt dich. Sie kann Fehler machen.
+Baue dir einen KI-Kollegen mit Rolle und Gedächtnis. Die Werkstatt richtet sich an Studierende und Lehrende. Sie ist eine Testfassung: Erste Modell-Läufe bestanden, noch kein Lauf in der echten Oberfläche. Rückmeldungen aus der echten Nutzung sind willkommen. Entstanden in einem Masterlehrgang. Du entscheidest, die KI unterstützt dich. Sie kann Fehler machen.
 
 Gebaut von biteme.digital: Im [Regal](https://github.com/bitemedigital) findest du weitere Werkzeuge zum Selbermachen.
 
