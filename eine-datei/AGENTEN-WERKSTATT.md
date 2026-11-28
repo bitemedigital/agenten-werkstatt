@@ -1,6 +1,6 @@
 # Agenten-Werkstatt: eine Datei
 
-Version 2.1 · Stand 30.11.2026 · Testfassung. Modell-Lauf zu `c43c6f3` bestanden; zwei anschließende Textkorrekturen noch nicht erneut geprüft. Noch kein Lauf in der echten Oberfläche. Details in TESTLAEUFE.md. Rückmeldungen aus der echten Nutzung sind willkommen.
+Version 2.1 · Stand 30.11.2026 · Testfassung: Erste Modell-Läufe bestanden, noch kein Lauf in der echten Oberfläche. Rückmeldungen aus der echten Nutzung sind willkommen.
 
 Lade diese Datei in einen neuen Chat oder füge ihren Text ein. Schreibe: **Folge der Anleitung in dieser Datei.**
 

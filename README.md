@@ -8,6 +8,8 @@ Gebaut von biteme.digital: Im [Regal](https://github.com/bitemedigital) findest 
 
 ## In drei Schritten loslegen
 
+Bis zur ersten echten Aufgabe beantwortest du rund 20 kurze Fragen.
+
 1. Lade die [einzelne Werkstatt-Datei](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/AGENTEN-WERKSTATT.md) herunter. Für Beispiele und den Ordner-Weg nimm das [Werkstatt-Paket als ZIP](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/agenten-werkstatt-2.1.zip) und entpacke es per Doppelklick. Öffne darin den Ordner `agenten-werkstatt`. Falls dein Browser die einzelne Datei als Text anzeigt, kannst du den ganzen Text direkt kopieren.
 2. Öffne am Computer einen neuen Chat, zum Beispiel mit ChatGPT, Claude oder Gemini. Lade `AGENTEN-WERKSTATT.md` hoch. Im ZIP findest du sie unter `eine-datei/`. Falls der Upload nicht geht, öffne die Datei als Text und kopiere ihren gesamten Inhalt in den Chat. Nutze am Mac TextEdit und unter Windows Editor: Öffne die App und wähle über **Datei > Öffnen** die heruntergeladene Datei aus. Speichere eigene Kopien als reinen Text, nicht als Word-Datei.
 3. Sende diesen Startsatz und beantworte die Fragen:
