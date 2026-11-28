@@ -1,6 +1,6 @@
 # Agenten-Werkstatt: eine Datei
 
-Version 2.1 · Stand 27.11.2026 · noch nicht praktisch erprobte Testfassung.
+Version 2.1 · Stand 30.11.2026 · noch nicht praktisch erprobte Testfassung.
 
 Lade diese Datei in einen neuen Chat oder füge ihren Text ein. Schreibe: **Folge der Anleitung in dieser Datei.**
 

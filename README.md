@@ -1,18 +1,20 @@
 # Agenten-Werkstatt
 
+Version 2.1 · Stand 30.11.2026.
+
 Baue dir einen KI-Kollegen mit Rolle und Gedächtnis. Die Werkstatt richtet sich an Studierende und Lehrende. Sie ist eine noch nicht praktisch erprobte Testfassung. Entstanden in einem Masterlehrgang. Du entscheidest, die KI unterstützt dich. Sie kann Fehler machen.
 
 Gebaut von biteme.digital: Im [Regal](https://github.com/bitemedigital) findest du weitere Werkzeuge zum Selbermachen.
 
 ## In drei Schritten loslegen
 
-1. Lade die [einzelne Werkstatt-Datei](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/AGENTEN-WERKSTATT.md) herunter. Für Beispiele und den Ordner-Weg nimm das [Werkstatt-Paket als ZIP](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/agenten-werkstatt-2.1.zip) und entpacke es per Doppelklick. Öffne darin den Ordner `agenten-werkstatt`. Die Links sind vorbereitet und funktionieren erst nach Veröffentlichung des Releases. Bis dahin kannst du die [Datei hier öffnen](eine-datei/AGENTEN-WERKSTATT.md) und ihren Text kopieren.
-2. Öffne am Computer einen neuen Chat, zum Beispiel mit ChatGPT, Claude oder Gemini. Lade `AGENTEN-WERKSTATT.md` hoch. Im ZIP findest du sie unter `eine-datei/`. Falls der Upload nicht geht, öffne die Datei als Text und kopiere ihren gesamten Inhalt in den Chat. In GitHub kannst du dafür die Ansicht **Code** der Datei nutzen, am Mac TextEdit und unter Windows Editor. Speichere eigene Kopien als reinen Text, nicht als Word-Datei.
+1. Lade die [einzelne Werkstatt-Datei](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/AGENTEN-WERKSTATT.md) herunter. Für Beispiele und den Ordner-Weg nimm das [Werkstatt-Paket als ZIP](https://github.com/bitemedigital/agenten-werkstatt/releases/latest/download/agenten-werkstatt-2.1.zip) und entpacke es per Doppelklick. Öffne darin den Ordner `agenten-werkstatt`. Falls dein Browser die einzelne Datei als Text anzeigt, kannst du den ganzen Text direkt kopieren.
+2. Öffne am Computer einen neuen Chat, zum Beispiel mit ChatGPT, Claude oder Gemini. Lade `AGENTEN-WERKSTATT.md` hoch. Im ZIP findest du sie unter `eine-datei/`. Falls der Upload nicht geht, öffne die Datei als Text und kopiere ihren gesamten Inhalt in den Chat. Nutze am Mac TextEdit und unter Windows Editor: Öffne die App und wähle über **Datei > Öffnen** die heruntergeladene Datei aus. Speichere eigene Kopien als reinen Text, nicht als Word-Datei.
 3. Sende diesen Startsatz und beantworte die Fragen:
 
    **Folge der Anleitung in dieser Datei.**
 
-Dein erster Weg ist der Browser oder eine Chat-App. Ein kostenloser Einstieg ist möglich, solange dein jeweiliger Zugang und dessen Limits es erlauben. Stand 27.11.2026, siehe [Quellen](QUELLEN.md). Gib keine vertraulichen Unterlagen oder Daten anderer Menschen ein. Prüfe die Regeln deiner Hochschule zur KI-Nutzung und zu deiner Arbeit.
+Dein erster Weg ist der Browser oder eine Chat-App. Ein kostenloser Einstieg ist möglich, solange dein jeweiliger Zugang und dessen Limits es erlauben. Quellenprüfung am 27.11.2026, siehe [Quellen](QUELLEN.md). Gib keine vertraulichen Unterlagen oder Daten anderer Menschen ein. Prüfe die Regeln deiner Hochschule zur KI-Nutzung und zu deiner Arbeit.
 
 ## Dein Gedächtnis sichern
 
@@ -42,7 +44,7 @@ Für den Ordner-Weg bitte die KI: `Lies beispiele/abschlussarbeit/START.md und f
 
 ## Weiterlernen
 
-Für die Grundlagen: [ki-start](https://github.com/bitemedigital/ki-start). Für Lernaufgaben: [lern-coach](https://github.com/bitemedigital/lern-coach). Für mehrere Kollegen: [ki-team](https://github.com/bitemedigital/ki-team). Die geplante Veröffentlichung beginnt mit ki-start 1.1, danach folgt lern-coach, dann ki-team und diese Werkstatt, zuletzt das Profil-Regal. Bis dahin können die Links noch ins Leere führen.
+Für die Grundlagen: [ki-start](https://github.com/bitemedigital/ki-start). Weitere Pakete findest du im [Regal](https://github.com/bitemedigital).
 
 ## Lizenz
 

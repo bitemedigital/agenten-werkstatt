@@ -4,7 +4,7 @@ Für Lehrende, die Studierenden den Bau eines eigenen KI-Kollegen zeigen wollen.
 
 ## Voraussetzungen
 
-- Computer mit Browser, Internet und einem von der Hochschule erlaubten Zugang zu einer Chat-App. Niemand muss im Kurs ein Abo abschließen. Verfügbare Gratis-Zugänge und Grenzen: Stand 27.11.2026, siehe [Quellen](QUELLEN.md). Bei einem Limit mit einer anderen Person gemeinsam weiterarbeiten oder die Dateien ohne KI entwerfen.
+- Computer mit Browser, Internet und einem von der Hochschule erlaubten Zugang zu einer Chat-App. Niemand muss im Kurs ein Abo abschließen. Verfügbare Gratis-Zugänge und Grenzen: Quellenprüfung am 27.11.2026, siehe [Quellen](QUELLEN.md). Bei einem Limit mit einer anderen Person gemeinsam weiterarbeiten oder die Dateien ohne KI entwerfen.
 - Die [Werkstatt-Datei](eine-datei/AGENTEN-WERKSTATT.md) und optional der [Abschlussarbeits-Kollege](eine-datei/ABSCHLUSSARBEITS-KOLLEGE.md) liegen bereit. Upload oder Einfügen des gesamten Textes muss möglich sein.
 - Die Teilnehmenden können einen Text kopieren, als reine Textdatei oder Notiz speichern und wiederfinden. Keine Kommandozeile nötig.
 - Vorab mit der Hochschule klären: erlaubte Werkzeuge, Eigenleistung, Kennzeichnung der KI-Nutzung, verlangte Dokumentation, Umgang mit Daten und Prüfungsregeln. Die Regeln der Hochschule und der Betreuung gelten auch für diese Übung. Nur erfundene Übungsdaten oder eigene unkritische Inhalte verwenden, keine Interviewdaten oder fremden Kontaktdaten.
