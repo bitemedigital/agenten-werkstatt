@@ -1,6 +1,6 @@
 # Abschlussarbeits-Kollege: eine Datei
 
-Version 2.1 · Stand 30.11.2026 · noch nicht praktisch erprobte Testfassung.
+Version 2.1 · Stand 30.11.2026.
 
 Lade diese Datei in einen neuen Chat oder füge den ganzen Text ein. Sende: **Lies die Datei und folge dem Abschnitt START.** Sie enthält den vollständigen Beispielagenten; weitere Dateien sind nicht nötig. Sichere bei jeder Übergabe die ganze aktualisierte Datei und stelle sie im neuen Chat erneut bereit.
 

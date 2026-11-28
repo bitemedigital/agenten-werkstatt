@@ -30,4 +30,4 @@ Lade die einzelne Beispieldatei hoch oder füge ihren ganzen Text ein. Sende `Li
 
 Die Lernenden zeigen am Ende ihre gespeicherte Datei, die bestätigte Korrektur und die Antwort im neuen Chat. Nutze dafür freiwillige, unkritische Ausschnitte. Bewerte das begründete Prüfen und die eigene Entscheidung, nicht die Textmenge der KI. Bei einem Hänger wird der beobachtete Schritt festgehalten und später wiederholt.
 
-Die Werkstatt ist eine noch nicht praktisch erprobte Testfassung. Lehrende sollten den Ablauf vor dem Kurs selbst mit dem vorgesehenen Zugang durchspielen. Mac und Windows sowie Datei-Upload und Text-Einfügen getrennt prüfen.
+Lehrende sollten den Ablauf vor dem Kurs selbst mit dem vorgesehenen Zugang durchspielen. Mac und Windows sowie Datei-Upload und Text-Einfügen getrennt prüfen.

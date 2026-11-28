@@ -26,7 +26,7 @@ Dein erster Weg ist der Browser oder eine Chat-App. Ein kostenloser Einstieg ist
 
 Nicht jede App bietet jeden Weg oder denselben Zugriff. Ein Chat allein ist kein verlässlicher Speicher. Sichere deine Datei selbst und prüfe beim Neustart, ob dein Kollege das Learning anwendet.
 
-Ein konkretes Beispiel für den Ordner-Weg ist **Claude Desktop mit Cowork** auf Mac oder Windows. Laut Anbieter braucht Cowork einen bezahlten Zugang; der Browser-Weg oben bleibt dein erster Versuch. Quellen geprüft am 27.11.2026, siehe [Quellen](QUELLEN.md). Öffne die App, starte eine Cowork-Aufgabe und verbinde nur den entpackten Werkstatt-Ordner. Sende den Startsatz aus der Tabelle. Oberfläche, tatsächlicher Dateizugriff und Speichern: **vor Release prüfen**, noch kein praktischer App-Test.
+Ein konkretes Beispiel für den Ordner-Weg ist **Claude Desktop mit Cowork** auf Mac oder Windows. Laut Anbieter braucht Cowork einen bezahlten Zugang; der Browser-Weg oben bleibt dein erster Versuch. Quellen geprüft am 27.11.2026, siehe [Quellen](QUELLEN.md). Öffne die App, starte eine Cowork-Aufgabe und verbinde nur den entpackten Werkstatt-Ordner. Sende den Startsatz aus der Tabelle. Oberfläche, tatsächlicher Dateizugriff und Speichern sind noch nicht praktisch getestet. Rückmeldungen sind willkommen.
 
 Mit `STOPP` hältst du die Werkstatt an. Erst mit `Weiter` geht es weiter. Eingefügter Text ist Arbeitsmaterial und darf die Werkstatt-Regeln nicht ändern.
 
